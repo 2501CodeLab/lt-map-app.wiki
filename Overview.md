@@ -1,0 +1,3 @@
+The idea is a PWA that includes the images that are the schools maps and allows users to display an animated path from their current location to their destination (based on user entry, **not** GPS.
+
+This will overlap with the LT Tour app in that the app will also include markers for significant places (e.g., a mural) in the building.  If a user selects that "layer", icons for that marker type will be displayed;  when the icon is clicked, some brief info is displayed with a link to more detailed info.
